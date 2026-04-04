@@ -1066,13 +1066,12 @@
     }
 
     .screenshot-col--primary .phone-frame {
-      width: 180px;
+      width: 260px;
     }
 
-    .screenshot-col--secondary .phone-frame {
-      width: 140px;
-      opacity: 0.65;
-      transform: translateY(32px);
+    .screenshot-col--center .phone-frame {
+      transform: translateY(-20px);
+      box-shadow: 0 16px 48px rgba(45, 45, 45, 0.15);
     }
 
     .screenshots-section .phone-frame {
@@ -1101,10 +1100,19 @@
         gap: 10px;
       }
       .screenshot-col--primary .phone-frame {
-        width: 140px;
+        width: 200px;
       }
-      .screenshot-col--secondary .phone-frame {
-        width: 110px;
+    }
+
+    @media (max-width: 768px) {
+      .screenshots-grid {
+        gap: 12px;
+      }
+      .screenshot-col--primary .phone-frame {
+        width: 180px;
+      }
+      .screenshot-col--center .phone-frame {
+        transform: translateY(-12px);
       }
     }
 
@@ -1115,13 +1123,14 @@
       .screenshots-grid {
         flex-direction: column;
         align-items: center;
-        gap: 24px;
-      }
-      .screenshot-col--secondary {
-        display: none;
+        gap: 32px;
       }
       .screenshot-col--primary .phone-frame {
-        width: 240px;
+        width: 260px;
+      }
+      .screenshot-col--center .phone-frame {
+        transform: translateY(0);
+        box-shadow: 0 8px 32px rgba(45, 45, 45, 0.10);
       }
     }
   </style>
@@ -1337,12 +1346,6 @@
       <h2 class="section-title">Built for the moments<br/>that matter most.</h2>
       <div class="screenshots-grid">
 
-        <div class="screenshot-col screenshot-col--secondary">
-          <div class="phone-frame">
-            <img src="home-screen-web.png" alt="CoParent Shield home dashboard" loading="lazy"/>
-          </div>
-        </div>
-
         <div class="screenshot-col screenshot-col--primary">
           <div class="phone-frame">
             <img src="analyzeresult-screen-web.png" alt="Message analysis — tactics detected" loading="lazy"/>
@@ -1350,7 +1353,7 @@
           <p class="screenshot-caption">Identify tactics instantly</p>
         </div>
 
-        <div class="screenshot-col screenshot-col--primary">
+        <div class="screenshot-col screenshot-col--primary screenshot-col--center">
           <div class="phone-frame">
             <img src="journal-screen-web.png" alt="Court-ready incident journal" loading="lazy"/>
           </div>
@@ -1362,12 +1365,6 @@
             <img src="patternreport-screen-web.png" alt="Pattern report — escalation tracking" loading="lazy"/>
           </div>
           <p class="screenshot-caption">Track escalation over time</p>
-        </div>
-
-        <div class="screenshot-col screenshot-col--secondary">
-          <div class="phone-frame">
-            <img src="childscript-screen-web.png" alt="Child scripts — age-appropriate communication" loading="lazy"/>
-          </div>
         </div>
 
       </div>
