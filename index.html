@@ -250,6 +250,19 @@
       animation: fadeUp 0.7s ease forwards 0.5s;
     }
 
+    .hero-waitlist-link {
+      display: block;
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--slate);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .hero-waitlist-link:hover {
+      color: var(--charcoal);
+      text-decoration: underline;
+    }
+
     .btn-primary {
       display: inline-flex;
       align-items: center;
@@ -1031,6 +1044,86 @@
         justify-content: center;
       }
     }
+    .screenshots-section {
+      padding: 100px 40px;
+      background: var(--linen);
+      overflow: hidden;
+    }
+
+    .screenshots-grid {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 56px;
+    }
+
+    .screenshot-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .screenshot-col--primary .phone-frame {
+      width: 180px;
+    }
+
+    .screenshot-col--secondary .phone-frame {
+      width: 140px;
+      opacity: 0.65;
+      transform: translateY(32px);
+    }
+
+    .screenshots-section .phone-frame {
+      border-radius: 28px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      box-shadow: 0 8px 32px rgba(45, 45, 45, 0.10);
+      background: var(--cream);
+    }
+
+    .phone-frame img {
+      width: 100%;
+      display: block;
+    }
+
+    .screenshot-caption {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--slate);
+      text-align: center;
+      letter-spacing: 0.2px;
+    }
+
+    @media (max-width: 900px) {
+      .screenshots-grid {
+        gap: 10px;
+      }
+      .screenshot-col--primary .phone-frame {
+        width: 140px;
+      }
+      .screenshot-col--secondary .phone-frame {
+        width: 110px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .screenshots-section {
+        padding: 60px 24px;
+      }
+      .screenshots-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+      .screenshot-col--secondary {
+        display: none;
+      }
+      .screenshot-col--primary .phone-frame {
+        width: 240px;
+      }
+    }
   </style>
 </head>
 
@@ -1079,6 +1172,7 @@
             </svg>
           </a>
         </div>
+        <a href="#notify" class="hero-waitlist-link">or join the waitlist ↓</a>
         <p class="store-note">
           <span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
@@ -1237,6 +1331,49 @@
     </div>
   </section>
 
+  <section class="screenshots-section">
+    <div class="section-inner">
+      <div class="section-label">The App</div>
+      <h2 class="section-title">Built for the moments<br/>that matter most.</h2>
+      <div class="screenshots-grid">
+
+        <div class="screenshot-col screenshot-col--secondary">
+          <div class="phone-frame">
+            <img src="home-screen-web.png" alt="CoParent Shield home dashboard" loading="lazy"/>
+          </div>
+        </div>
+
+        <div class="screenshot-col screenshot-col--primary">
+          <div class="phone-frame">
+            <img src="analyzeresult-screen-web.png" alt="Message analysis — tactics detected" loading="lazy"/>
+          </div>
+          <p class="screenshot-caption">Identify tactics instantly</p>
+        </div>
+
+        <div class="screenshot-col screenshot-col--primary">
+          <div class="phone-frame">
+            <img src="journal-screen-web.png" alt="Court-ready incident journal" loading="lazy"/>
+          </div>
+          <p class="screenshot-caption">Document for your attorney</p>
+        </div>
+
+        <div class="screenshot-col screenshot-col--primary">
+          <div class="phone-frame">
+            <img src="patternreport-screen-web.png" alt="Pattern report — escalation tracking" loading="lazy"/>
+          </div>
+          <p class="screenshot-caption">Track escalation over time</p>
+        </div>
+
+        <div class="screenshot-col screenshot-col--secondary">
+          <div class="phone-frame">
+            <img src="childscript-screen-web.png" alt="Child scripts — age-appropriate communication" loading="lazy"/>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <!-- TACTICS LIBRARY -->
   <section id="tactics" class="tactics-section">
     <div class="section-inner">
@@ -1363,6 +1500,7 @@
       <a href="/" class="footer-logo">CoParent Shield</a>
       <ul class="footer-links">
         <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="support.html">Support</a></li>
         <li><a href="mailto:hello@coparentshield.net">Contact</a></li>
       </ul>
       <p class="footer-copy">© 2026 Livanelli LLC. All rights reserved.</p>
