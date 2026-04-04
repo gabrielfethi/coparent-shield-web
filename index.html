@@ -1441,11 +1441,7 @@
 
       <!-- Form — hidden after success -->
       <form class="notify-form" id="notify-form" onsubmit="handleSubscribe(event)">
-        <!-- Mailchimp honeypot — do not remove -->
-        <div style="position:absolute;left:-5000px;" aria-hidden="true">
-          <input type="text" name="b_c0f3ffea059a0745b598a2a16_99650e2a6b" tabindex="-1" value="">
-        </div>
-        <input type="email" id="notify-email" name="EMAIL" placeholder="your@email.com" required autocomplete="email" />
+        <input type="email" id="notify-email" placeholder="your@email.com" required autocomplete="email" />
         <button type="submit" id="notify-btn">Notify Me</button>
       </form>
 
@@ -1506,7 +1502,6 @@
       observer.observe(el);
     });
 
-    // ── Mailchimp subscribe via fetch (no page redirect) ──────────
     async function handleSubscribe(e) {
       e.preventDefault();
 
@@ -1518,26 +1513,21 @@
       btn.textContent = 'Submitting…';
       btn.disabled = true;
 
-      const MAILCHIMP_URL =
-        'https://gmail.us14.list-manage.com/subscribe/post?u=c0f3ffea059a0745b598a2a16&id=99650e2a6b&f_id=002aade0f0';
+      const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdr0G56vafdQXkH9pnavjfbV6OkTFaIfVz60A6SEByNq67NWw/formResponse';
+      const ENTRY_ID = 'entry.1943881367';
 
       const body = new FormData();
-      body.append('EMAIL', email);
-      body.append('b_c0f3ffea059a0745b598a2a16_99650e2a6b', ''); // honeypot
+      body.append(ENTRY_ID, email);
 
       try {
-        // mode: 'no-cors' — browser won't block the cross-origin POST.
-        // We can't read the response, but the subscription goes through.
-        await fetch(MAILCHIMP_URL, { method: 'POST', body, mode: 'no-cors' });
+        await fetch(GOOGLE_FORM_URL, { method: 'POST', body, mode: 'no-cors' });
       } catch (_) {
-        // Network error — subscription may or may not have gone through.
-        // We still show success to avoid confusing the user.
+        // no-cors means we can't read the response — submission goes through anyway
       }
 
-      // Hide form, show success
       document.getElementById('notify-form').style.display = 'none';
+      document.getElementById('notify-success').style.display = 'flex';
       document.getElementById('notify-privacy').style.display = 'none';
-      document.getElementById('notify-success').classList.add('visible');
     }
   </script>
 </body>
