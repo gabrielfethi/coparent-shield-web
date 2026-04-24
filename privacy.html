@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — CoParent Shield</title>
   <meta name="description"
-    content="CoParent Shield Privacy Policy. Your journal data stays on your device. We take privacy seriously." />
+    content="CoParent Shield Privacy Policy. Your data is private and secured to your account. We take privacy seriously." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -412,14 +412,14 @@
   <div class="page-header">
     <p>Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: March 8, 2026</p>
+    <p class="updated">Last updated: April 23, 2026</p>
   </div>
 
   <div class="summary-bar">
     <div class="summary-bar-inner">
       <h2>The short version</h2>
       <ul class="summary-list">
-        <li>Your journal entries and incident documentation are stored only on your device — they never leave it.</li>
+        <li>Your journal entries and incident documentation are private and secured to your account. Cloud sync coming soon.</li>
         <li>When you analyze a message, the text is sent to Anthropic's API to generate the analysis. It is not stored
           by us.</li>
         <li>We do not sell your data to anyone, ever.</li>
@@ -467,11 +467,11 @@
           communications for AI-powered analysis. This text is transmitted to Anthropic's API to generate the analysis
           response.</li>
         <li><strong>Journal entries:</strong> Text you write in the Journal feature, including incident descriptions,
-          dates, and notes. This data is stored exclusively on your device.</li>
+          dates, and notes. This data is securely stored and tied to your account.</li>
         <li><strong>Child script inputs:</strong> Information you provide when generating age-appropriate scripts, such
           as your child's age and a description of the situation.</li>
         <li><strong>Onboarding information:</strong> Basic information you enter during setup (such as your general
-          situation), stored locally on your device.</li>
+          situation), securely stored and tied to your account.</li>
         <li><strong>Email address:</strong> If you sign up for early access notifications or contact us directly.</li>
       </ul>
 
@@ -512,10 +512,11 @@
     <div class="policy-section" id="data-storage">
       <h2>4. Data Storage and Security</h2>
 
-      <h3>On-Device Storage (Journal and Personal Data)</h3>
-      <p>Your journal entries, incident documentation, and personal settings are stored in an encrypted SQLite database
-        on your device only. This data is never transmitted to our servers or any third party. If you delete the App,
-        this data is permanently deleted.</p>
+      <h3>Secure Account Storage (Journal and Personal Data)</h3>
+      <p>Your journal entries, incident documentation, and personal settings are securely stored and tied to your
+        account. We use Firebase Authentication to sign you in. Cloud sync and browser access are coming in a future
+        update; until then, this data remains on your device. If you delete the App, this data is removed from your
+        device.</p>
 
       <h3>Message Analysis Data</h3>
       <p>When you submit a message for analysis, the text is transmitted over an encrypted HTTPS connection to our
@@ -526,14 +527,15 @@
       <h3>Security Measures</h3>
       <ul>
         <li>All data transmitted between the App and our server is encrypted using HTTPS/TLS</li>
-        <li>On-device data is stored in an encrypted SQLite database</li>
+        <li>Local app data is stored in an encrypted database</li>
         <li>We do not maintain databases of your personal content on our servers</li>
         <li>We follow industry-standard security practices to protect any data we do process</li>
       </ul>
 
       <div class="highlight-box">
-        <p>Because journal data is stored only on your device, we cannot recover it if you lose your device or uninstall
-          the App before the cloud backup feature is available. We recommend keeping regular device backups.</p>
+        <p>Cloud sync is coming in a future update. Until then, journal data lives on your device — if you lose your
+          device or uninstall the App before cloud sync ships, we cannot recover it. We recommend keeping regular
+          device backups.</p>
       </div>
     </div>
 
@@ -546,6 +548,13 @@
         governed by their API usage policies and privacy policy. We use Anthropic's API with settings that limit data
         retention to the extent possible. See <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener"
           style="color:var(--sage-dark);">Anthropic's Privacy Policy</a>.</p>
+
+      <h3>Firebase (Authentication)</h3>
+      <p>We use Google Firebase Authentication to create and sign in to your account. When you sign up, your email
+        address and a unique account identifier are stored by Firebase on Google's infrastructure. We do not send your
+        journal entries, incident documentation, or message content to Firebase. Firebase's handling of authentication
+        data is governed by <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener"
+          style="color:var(--sage-dark);">Google's Firebase Privacy and Security information</a>.</p>
 
       <h3>Apple App Store / Google Play Store</h3>
       <p>If you download the App through the App Store or Google Play, Apple or Google may collect information in
@@ -563,9 +572,9 @@
       <h2>6. Your Rights and Choices</h2>
 
       <h3>Deleting Your Data</h3>
-      <p>You can delete all locally stored data at any time from within the App via Settings → Privacy → Delete All
-        Data. This action is permanent and cannot be undone. Deleting the App from your device also removes all locally
-        stored data.</p>
+      <p>You can delete all your data at any time from within the App via Settings → Privacy → Delete All Data. This
+        action is permanent and cannot be undone. Deleting the App from your device also removes all data stored on
+        the device.</p>
 
       <h3>Early Access Email</h3>
       <p>If you signed up for early access notifications, you can unsubscribe at any time by clicking the unsubscribe
